@@ -9,13 +9,13 @@ Markdown skill files for AI agents (Claude Code, Cursor, Windsurf, and others) t
 ## Installation
 
 ```bash
-npx skills hubspot/agent-cli-skills
+npx skills add hubspot/agent-cli-skills
 ```
 
-This installs all skills into your project's `.claude/skills/` directory. To install a single skill:
+The installation directory depends on the agent you select. To install only `bulk-operations`:
 
 ```bash
-npx skills hubspot/agent-cli-skills/bulk-operations
+npx skills add hubspot/agent-cli-skills --skill bulk-operations
 ```
 
 ---
